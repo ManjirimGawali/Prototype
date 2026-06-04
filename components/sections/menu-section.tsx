@@ -130,7 +130,7 @@ export function MenuSection() {
             <MenuCard
               key={item.id}
               item={item}
-              index={i}
+            //   index={i}
               onAddToCart={() => handleAddToCart(item)}
             />
           ))}
